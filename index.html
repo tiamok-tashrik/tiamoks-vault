@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101923">
+  <meta name="description" content="A private, device-based prize bond organizer and draw checker by TIAMOK Technology.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <title>TIAMOK VAULT — Prize Bond Manager</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><img class="brand-mark" src="./icon-192.png" alt="" width="39" height="39"><div><p class="brand-name">TIAMOK <span>VAULT</span></p><p class="brand-sub">Prize bond manager</p></div></div>
+    <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch colour theme"><span aria-hidden="true">◐</span><span id="theme-label">Theme</span></button>
+  </header>
+  <main id="app" aria-live="polite">
+    <section class="hero"><div class="eyebrow">TIAMOK Technology</div><h2>Your bonds. Your records.</h2><p>Keep your prize bond numbers organized, compare them with draw results, and manage your records privately on this device.</p><span class="hero-note"><span aria-hidden="true">◆</span> Private by design · No account required</span></section>
+    <section class="stats" aria-label="Your bond summary">
+      <div class="stat"><div class="stat-label">Saved bonds</div><div class="stat-value" id="stat-bonds">—</div></div>
+      <div class="stat"><div class="stat-label">Draw checks</div><div class="stat-value" id="stat-draws">—</div></div>
+      <div class="stat"><div class="stat-label">Matches found</div><div class="stat-value" id="stat-matches">—</div></div>
+    </section>
+    <section id="view" aria-label="Vault workspace"><div class="panel"><p class="sub">Opening your local vault…</p></div></section>
+    <p class="footer">Built by <strong>TIAMOK Technology</strong> · <a href="https://org.tiamok-technology.workers.dev/" target="_blank" rel="noopener noreferrer">Official website</a><br>Your bond records stay in this browser. Back them up before clearing browser data.</p>
+  </main>
+  <nav class="tabs" aria-label="Main navigation">
+    <button class="tab" type="button" data-tab="bonds" aria-selected="true"><span class="tab-icon" aria-hidden="true">▤</span><span>Bonds</span></button>
+    <button class="tab" type="button" data-tab="check" aria-selected="false"><span class="tab-icon" aria-hidden="true">⌕</span><span>Check draw</span></button>
+    <button class="tab" type="button" data-tab="history" aria-selected="false"><span class="tab-icon" aria-hidden="true">◷</span><span>History</span></button>
+    <button class="tab" type="button" data-tab="backup" aria-selected="false"><span class="tab-icon" aria-hidden="true">⇅</span><span>Backup</span></button>
+  </nav>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="./app.js" defer></script>
+</body>
+</html>

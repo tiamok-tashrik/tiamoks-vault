@@ -1,0 +1,13 @@
+# Operating systems
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local test exports and backups
+tiamok-vault-backup*.json
+tiamok-vault-*.csv
